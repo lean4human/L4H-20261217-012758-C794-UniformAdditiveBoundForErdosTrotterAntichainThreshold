@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012758-C794-UniformAdditiveBoundForErdosTrotterAntichainThreshold",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "967e1131a69691253ada7cda8478911105db9e2e1d1ed5e012bd99deab72a87c",
+      "source": {
+        "revision": "cf4bbb937e806219efe9640e6f69fe991738c771",
+        "path": "README.md",
+        "sha256": "9bd8e20bab01114bb26dba2d969e91e895c6c69da96575c6de9a061bb433e6a5",
+        "authors": [
+          "Yixin He",
+          "Quanyu Tang"
+        ],
+        "locator": "Section 5, Problem 5.1, printed p. 10, with the threshold from Definition 1.3.",
+        "prior_credit": "He and Tang establish the linear main term and ask for a uniform additive bound. The later proof package coordinated by M. Thiim yields five as an admissible constant by its exact threshold formulas."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist an absolute constant $C>0$ such that $n_0(r)\\le 2r+C$ for every integer $r\\ge 4$?",
+          "title": "Bounded additive error in the Erdős–Trotter antichain threshold",
+          "value": "A uniform additive bound would determine how closely the threshold follows its established linear main term."
+        },
+        "zh": {
+          "statement": "是否存在绝对常数 $C>0$，使得每个整数 $r\\ge 4$ 都满足 $n_0(r)\\le 2r+C$？",
+          "title": "Erdős–Trotter 反链阈值的有界加性误差",
+          "value": "统一的加性上界会刻画阈值与已知线性主项之间的偏差。"
+        }
+      }
+    }
+  }
 }
